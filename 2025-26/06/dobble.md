@@ -241,20 +241,6 @@ La grafica non deve distrarre: deve rendere immediata la ricerca del simbolo com
 </div>
 
 ---
-
-# Obiettivo del progetto
-
-Chi dovra' realizzare questo gioco dovra' costruire una versione personale di DOBBLE che rispetti queste idee:
-
-- confronto visivo tra due carte
-- un solo simbolo comune per round
-- risposte tramite selezione del giocatore
-- punti, vite e tempo come regole principali
-- schermate chiare dall'inizio alla fine della partita
-
-L'implementazione concreta puo' cambiare, ma il funzionamento del gioco deve restare questo.
-
----
 <style scoped>
 img {
   display: block;
