@@ -2,7 +2,7 @@
 
 > Materiale didattico per incontri con scuole superiori
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![Python Version](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/downloads/)
 [![Maintained](https://img.shields.io/badge/Maintained-yes-green.svg)](https://github.com/PythonBiellaGroup/ProgettoScuole)
 
@@ -103,7 +103,7 @@ Progetti eccellenti degli studenti (aggiornato a fine anno):
 
 ## 📜 Licenza
 
-Questo materiale didattico è rilasciato sotto licenza [MIT License](LICENSE).
+Questo materiale didattico è rilasciato sotto licenza [GNU GPL v3](LICENSE).
 
 Sei libero di:
 - ✅ Usare il materiale per scopi educativi
