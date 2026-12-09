@@ -123,6 +123,25 @@ style: |
     font-size: 2.3em;
     font-weight: 800;
   }
+  .visual-strip {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 22px 0;
+  }
+  .visual-item {
+    flex: 1;
+    padding: 12px 8px;
+    border: 1px solid rgba(96,165,250,0.45);
+    border-radius: 12px;
+    background: rgba(255,255,255,0.10);
+    text-align: center;
+  }
+  .visual-icon {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 1.65em;
+  }
   section.compact {
     padding: 44px 54px;
   }
@@ -146,7 +165,7 @@ style: |
 <!-- _class: lead -->
 
 # 🐍 Python + Open Source
-## Prendi, modifica, condividi
+## Siamo sulle spalle dei giganti
 
 III Liceo Scientifico — Scienze Applicate
 
@@ -156,79 +175,97 @@ Python Biella Group · 2026-27
 
 <!-- _class: lead -->
 
-<div class="question">Cosa, se condivisa, si moltiplica invece di diminuire?</div>
+# Domanda 1 — Le origini
 
-<div class="choice">A — Denaro</div>
-<div class="choice">B — Conoscenza</div>
-<div class="choice">C — Punti vita</div>
+<div class="question">Secondo voi, come è nato un linguaggio di programmazione come Python, famoso in tutto il mondo?</div>
 
-**30 secondi. Poi dite il perché.**
+**Fate qualche ipotesi...**
+
+---
+
+<!-- _class: compact -->
+
+# Risposta — Le origini
+
+Python è nato come progetto personale di **Guido van Rossum**, programmatore olandese, durante le vacanze di Natale del **1989**.
+
+Aveva qualche giorno libero e voleva costruire un linguaggio potente, ma più semplice e rapido da scrivere rispetto a quelli dell'epoca. L'idea era rendere la programmazione più semplice e accessibile.
 
 ---
 
 <!-- _class: lead -->
 
-# 🧠 Conoscenza condivisa
+# Domanda 2 — 📜 Il nome
 
-<div class="big">Si moltiplica</div>
-
-È il principio alla base dell'Open Source:
-
-una soluzione può essere studiata, migliorata e riutilizzata da tante persone.
+<div class="question">Perché si chiama Python?</div>
 
 ---
 
-# 🔓 Che cos'è l'Open Source?
+<!-- _class: compact -->
 
-**Codice sorgente accessibile e modificabile**
+# Risposta — Il nome
 
-- trasparenza
-- collaborazione
-- revisione tra persone
-- miglioramenti condivisi
-- licenze che definiscono cosa si può fare
+Il serpente non c'entra: Guido van Rossum scelse il nome dai copioni del *Monty Python's Flying Circus*,  un gruppo comico inglese, che stava leggendo in quel periodo.
 
-<blockquote>Open non significa “senza regole”. Significa “con una licenza pubblica”.</blockquote>
+Voleva un nome corto e fuori dagli schemi. È un indizio dello spirito di Python: programmare può essere una cosa seria, ma non deve essere noiosa.
 
 ---
 
-# 🧩 Quattro libertà
+<!-- _class: lead -->
 
-| Libertà | Esempio |
-|---|---|
-| Usare | eseguire il programma |
-| Studiare | capire il funzionamento |
-| Modificare | adattarlo alle proprie esigenze |
-| Ridistribuire | condividere copie o miglioramenti |
+# 📜 Una storia breve
 
-Licenze diverse possono imporre obblighi o limitazioni.
+- **1989**: Guido van Rossum inizia il progetto durante le vacanze
+- **1991**: prima versione pubblica
+- Il nome viene dai **Monty Python**
+- Oggi: Python 3 è la linea di versione principale
+- **Python 3.15** è la versione stabile recente; il ciclo di sviluppo continua
 
----
-
-# 🌍 Dove lo incontri ogni giorno
-
-- **Linux / Android**: server, telefoni, dispositivi
-- **Firefox**: browser
-- **LibreOffice**: scrittura e fogli
-- **VLC**: video
-- **Python**: dati, automazione, AI
-- **Blender**: grafica 3D
-- **Godot**: videogiochi
-
-<blockquote>L'Open Source è una parte dell'infrastruttura digitale, non una nicchia.</blockquote>
+<blockquote>Da progetto di una persona a ecosistema globale.</blockquote>
 
 ---
 
-# 🐍 Python: perché è interessante?
+<!-- _class: lead -->
 
-- open source
-- ad alto livello
-- interpretato
-- portabile
-- multi-paradigma
-- supportato da un ecosistema enorme
+# Domanda 3 — Cosa distingue il codice Python?
 
-<blockquote>Python cerca di rendere il codice leggibile prima che “furbo”.</blockquote>
+<div class="question">Avete mai visto il codice di un videogioco o di un sito web? Che impressione vi fa a prima vista?</div>
+
+
+
+---
+
+<!-- _class: compact -->
+
+# Risposta — La leggibilità
+
+Python dà importanza alla leggibilità: il codice si legge molto più spesso di quanto si scriva. Guardiamo gli esempi nelle prossime slide e poi proviamo dal vivo:
+
+```python
+nomi = ["Ada", "Guido", "Grace"]
+for nome in nomi:
+    print(f"Ciao, {nome}!")
+```
+
+Non servono mille simboli per esprimere un'idea. Se qualcosa non funziona, l'errore è un indizio da leggere e verificare, non un giudizio.
+
+---
+
+# 🧘 Lo Zen di Python
+
+```python
+import this
+```
+
+Principi che ritrovi nel codice:
+
+- **Esplicito** è meglio che implicito
+- **Semplice** è meglio che complesso
+- **Leggibile** conta
+- Evitare ambiguità
+
+<blockquote>Queste idee sono tecniche. E anche umane.</blockquote>
+
 
 ---
 
@@ -253,46 +290,6 @@ int main(void) {
 ```
 
 Python astrae parte della complessità della macchina, ma non è sempre il linguaggio più veloce.
-
----
-
-# 🧭 Due stili di python
-
-<br>
-
-**Script**
-
-```python
-nome = input("Come ti chiami? ")
-print("Ciao", nome)
-```
-
-**OOP**
-
-```python
-class Giocatore:
-    def __init__(self, nome):
-        self.nome = nome
-```
-
-Uno è adatto a sequenze brevi. L'altro organizza sistemi più grandi.
-
----
-
-# 🧘 Lo Zen di Python
-
-```python
-import this
-```
-
-Principi che ritrovi nel codice:
-
-- **Esplicito** è meglio che implicito
-- **Semplice** è meglio che complesso
-- **Leggibile** conta
-- Evitare ambiguità
-
-<blockquote>Queste idee sono tecniche. E anche umane.</blockquote>
 
 ---
 
@@ -329,30 +326,42 @@ iva_da_pagare = calcola_iva(150, 5)
 
 ---
 
-# 🎯 Sfida lampo
+<!-- _class: lead -->
 
-<div class="question">Migliorate il nome di questa funzione:</div>
+# Domanda 4 — Dove si usa Python?
 
-```python
-def f(a, b):
-    return (a + b) / 2
-```
-
-Avete 30 secondi.
-
-
+<div class="question">È solo un linguaggio per imparare o ci si fanno cose serie?</div>
 
 ---
 
-# 📜 Una storia breve
+<!-- _class: compact -->
 
-- **1989**: Guido van Rossum inizia il progetto durante le vacanze
-- **1991**: prima versione pubblica
-- Il nome viene dai **Monty Python**
-- Oggi: Python 3 è la linea principale
-- **Python 3.14** è la versione stabile recente; il ciclo di sviluppo continua
+# Risposta — Python nella realtà
 
-<blockquote>Da progetto di una persona a ecosistema globale.</blockquote>
+Python è tra i linguaggi più usati al mondo. Viene usato anche in alcune parti di piattaforme come **YouTube, Spotify e Instagram**.
+
+Si usa per analizzare dati scientifici, automatizzare attività, controllare dispositivi, creare giochi e sviluppare strumenti di intelligenza artificiale.
+
+Con gli stessi mattoncini si può realizzare un piccolo gioco in pochi minuti oppure contribuire a un progetto reale.
+
+<div class="visual-strip">
+  <div class="visual-item"><span class="visual-icon">📊</span><strong>Dati</strong></div>
+  <div class="visual-item"><span class="visual-icon">⚙️</span><strong>Automazione</strong></div>
+  <div class="visual-item"><span class="visual-icon">🎮</span><strong>Giochi</strong></div>
+  <div class="visual-item"><span class="visual-icon">🤖</span><strong>AI</strong></div>
+</div>
+
+---
+
+# 🐍 Python: perché è interessante?
+
+- 🔓 open source
+- 🧱 ad alto livello
+- ⚙️ interpretato
+- 💻 portabile
+- 🧭 multi-paradigma
+- 🌐 supportato da un ecosistema enorme
+
 
 ---
 
@@ -400,56 +409,84 @@ file = Path("dati.csv")
 - **Finanza**: risk analysis e automazione
 - **Didattica**: prototipi rapidi
 
-Usato ovunque non significhi “perfetto ovunque”.
+Usato ovunque non significa “perfetto ovunque”.
 
 ---
 
-# 🤖 Python nell'era dell'AI
+<!-- _class: lead -->
 
-<br>
+# Domanda 5 — La conoscenza
 
-L'AI può:
+<div class="question">Se aveste la ricetta segreta per la torta più buona del mondo, la terreste chiusa in cassaforte o la pubblichereste online?</div>
 
-- spiegare un errore
-- cercare alternative
-- tradurre o riassumere documentazione
-- proporre test
-
-Ma non può verificare da sola requisiti, correttezza, sicurezza,  comportamenti.
-
-<blockquote>Tu sei responsabile del risultato, anche quando l'hai chiesto all'AI.</blockquote>
 
 ---
 
-# 💪 Come si impara davvero?
+<!-- _class: compact -->
 
-<div class="big">Facendo + sbagliando</div>
+# Risposta — 🔓 L'Open Source
 
-1. prova a leggere il problema
-2. scrivi una prima soluzione
-3. esegui il codice
-4. leggi l'errore
-5. modifica una cosa alla volta
-6. verifica anche casi limite
+Nel software esiste anche una filosofia diversa: l'**Open Source**. Il codice sorgente è reso disponibile con una licenza che permette di usarlo, studiarlo, modificarlo e ridistribuirlo secondo le sue condizioni.
 
-<blockquote>Copiare una soluzione raddoppia la fretta. Capirla raddoppia l'apprendimento.</blockquote>
+Python è cresciuto anche grazie a persone e organizzazioni che possono imparare dal codice, riutilizzarlo e proporre miglioramenti.
+
 
 ---
 
-# 🐛 Debug = investigazione
+# 🧩 Quattro libertà
 
-| Sintomo | Domanda |
+| Libertà | Esempio |
 |---|---|
-| errore di sintassi | dove manca un simbolo? |
-| `NameError` | la variabile esiste? |
-| `TypeError` | gli oggetti hanno i tipi giusti? |
-| risultato sbagliato | quale ipotesi è falsa? |
+| Usare | eseguire il programma |
+| Studiare | capire il funzionamento |
+| Modificare | adattarlo alle proprie esigenze |
+| Ridistribuire | condividere copie o miglioramenti |
 
-Lo stacktrace non è un giudizio, è un indizio!
+Licenze diverse possono imporre obblighi o limitazioni.
 
 ---
 
-# 🎯 Quiz: trova l'intruso
+<!-- _class: lead -->
+
+# Domanda 6 — Chi ci guadagna?
+
+<div class="question">Se è aperto e spesso gratuito, perché tante persone dedicano tempo a scrivere codice per gli altri?</div>
+
+---
+
+<!-- _class: compact -->
+
+# Risposta — Collaborare per...
+
+1. **Non reinventare la ruota:** riusi strumenti già creati invece di partire ogni volta da zero.
+2. **Trovare più errori:** più persone possono esaminare il codice e proporre soluzioni.
+3. **Imparare e farsi conoscere:** contribuisci, impari dagli altri e mostri le tue capacità.
+
+Anche aziende e professionisti possono trarne vantaggio: condividere strumenti fa crescere un ecosistema da cui tutti possono ricavare valore.
+
+<div class="visual-strip">
+  <div class="visual-item"><span class="visual-icon">♻️</span><strong>Riusa</strong></div>
+  <div class="visual-item"><span class="visual-icon">🔎</span><strong>Controlla</strong></div>
+  <div class="visual-item"><span class="visual-icon">🌱</span><strong>Impara</strong></div>
+</div>
+
+---
+
+# 🌍 L'open source ogni giorno
+
+- **Linux / Android**: server, telefoni, dispositivi
+- **Firefox**: browser
+- **LibreOffice**: scrittura e fogli
+- **VLC**: video
+- **Python**: dati, automazione, AI
+- **Blender**: grafica 3D
+- **Godot**: videogiochi
+
+<blockquote>L'Open Source è una parte dell'infrastruttura digitale, non una nicchia.</blockquote>
+
+---
+
+# 🎯 Quiz finale: trova l'intruso
 
 Quale affermazione è meno corretta?
 
@@ -458,24 +495,20 @@ Quale affermazione è meno corretta?
 <div class="choice">C — Python è sempre il più veloce</div>
 <div class="choice">D — Python è adatto alla prototipazione</div>
 
-**20 secondi.**
-
 ---
 
 # 🚀 Ricapitolando
 
 - Open Source = codice disponibile con una licenza
 - Python privilegia leggibilità e rapidità di sviluppo
-- libreria standard ed ecosistema esterno sono i suoi superpoteri
+- Libreria standard ed ecosistema esterno sono i suoi superpoteri
 - il codice si legge più spesso di quanto si scriva
-- gli errori sono dati utili
-- l'AI è un alleato: tu resti responsabile
 
 ---
 
 # 🏁 Un pensiero per casa
 
-<div class="question">Quale progetto potresti creare e poi condividere?</div>
+<div class="question">Quale progetto ti piacerebbe creare e poi condividere?</div>
 
 - un gioco
 - un quiz
