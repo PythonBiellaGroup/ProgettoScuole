@@ -175,39 +175,32 @@ Python Biella Group · 2026-27
 
 <!-- _class: lead -->
 
-# Domanda 1 — Le origini
+# Le origini di Python
 
 <div class="question">Secondo voi, come è nato un linguaggio di programmazione come Python, famoso in tutto il mondo?</div>
-
-**Fate qualche ipotesi...**
-
----
-
-<!-- _class: compact -->
-
-# Risposta — Le origini
-
-Python è nato come progetto personale di **Guido van Rossum**, programmatore olandese, durante le vacanze di Natale del **1989**.
-
-Aveva qualche giorno libero e voleva costruire un linguaggio potente, ma più semplice e rapido da scrivere rispetto a quelli dell'epoca. L'idea era rendere la programmazione più semplice e accessibile.
 
 ---
 
 <!-- _class: lead -->
 
-# Domanda 2 — 📜 Il nome
+# Le origini di Python
 
-<div class="question">Perché si chiama Python?</div>
+<div class="question">Secondo voi, come è nato un linguaggio di programmazione come Python, famoso in tutto il mondo?</div>
+
+<br>
+<div class="choice">A — Da un gruppo di informatici nei laboratori di IBM</div>
+<div class="choice">B — Da un informatico europeo a casa sua, annoiato durante le vacanze natalizie</div>
+<div class="choice">C — Da una coppia di ingegneri in un garage della Silicon Valley</div>
+
 
 ---
 
-<!-- _class: compact -->
+<!-- _class: lead -->
 
-# Risposta — Il nome
+# Il nome
 
-Il serpente non c'entra: Guido van Rossum scelse il nome dai copioni del *Monty Python's Flying Circus*,  un gruppo comico inglese, che stava leggendo in quel periodo.
+<div class="question">Perché si chiama Python?</div>
 
-Voleva un nome corto e fuori dagli schemi. È un indizio dello spirito di Python: programmare può essere una cosa seria, ma non deve essere noiosa.
 
 ---
 
@@ -215,39 +208,23 @@ Voleva un nome corto e fuori dagli schemi. È un indizio dello spirito di Python
 
 # 📜 Una storia breve
 
-- **1989**: Guido van Rossum inizia il progetto durante le vacanze
+- **1989**: Guido van Rossum ci lavora come side-project durante le vacanze natalizie
 - **1991**: prima versione pubblica
-- Il nome viene dai **Monty Python**
-- Oggi: Python 3 è la linea di versione principale
-- **Python 3.15** è la versione stabile recente; il ciclo di sviluppo continua
+- Voleva costruire un linguaggio potente, ma più semplice e rapido da scrivere rispetto a quelli dell'epoca. L'idea era rendere la programmazione più semplice e accessibile
+- Il nome viene dai **Monty Python**, gruppo comico inglese
+- Voleva un nome corto e fuori dagli schemi. È un indizio dello spirito di Python: programmare può essere una cosa seria, ma non deve essere noiosa.
+- Oggi siamo alla versione **Python 3.15**: il ciclo di sviluppo continua
 
-<blockquote>Da progetto di una persona a ecosistema globale.</blockquote>
+
+<blockquote>Esempio di come una singola persona può impattare (positivamente) in modo globale.</blockquote>
 
 ---
 
 <!-- _class: lead -->
 
-# Domanda 3 — Cosa distingue il codice Python?
+# import this 
 
-<div class="question">Avete mai visto il codice di un videogioco o di un sito web? Che impressione vi fa a prima vista?</div>
-
-
-
----
-
-<!-- _class: compact -->
-
-# Risposta — La leggibilità
-
-Python dà importanza alla leggibilità: il codice si legge molto più spesso di quanto si scriva. Guardiamo gli esempi nelle prossime slide e poi proviamo dal vivo:
-
-```python
-nomi = ["Ada", "Guido", "Grace"]
-for nome in nomi:
-    print(f"Ciao, {nome}!")
-```
-
-Non servono mille simboli per esprimere un'idea. Se qualcosa non funziona, l'errore è un indizio da leggere e verificare, non un giudizio.
+<div class="question">import antigravity</div>
 
 ---
 
@@ -261,15 +238,15 @@ Principi che ritrovi nel codice:
 
 - **Esplicito** è meglio che implicito
 - **Semplice** è meglio che complesso
-- **Leggibile** conta
+- La **Leggibilità** è importante
 - Evitare ambiguità
 
-<blockquote>Queste idee sono tecniche. E anche umane.</blockquote>
+<blockquote>Sono principi di buon senso applicati all'Informatica</blockquote>
 
 
 ---
 
-# ⚡ Prima differenza
+# ⚡ Semplice meglio che complesso
 
 <br>
 
@@ -293,23 +270,7 @@ Python astrae parte della complessità della macchina, ma non è sempre il lingu
 
 ---
 
-# 🕵️ Esplicito o criptico?
-
-```python
-def f(x, y):
-    z = x * y * 0.22
-    return z
-
-iva = f(150, 5)
-```
-
-**Cosa rappresentano `f`, `x`, `y` e `0.22`?**
-
-La risposta dovrebbe essere evidente dal codice.
-
----
-
-# ✍️ Rendi il codice leggibile
+# ✍️ Esplicito meglio che implicito
 
 ```python
 def calcola_iva(prezzo, quantita):
@@ -326,34 +287,31 @@ iva_da_pagare = calcola_iva(150, 5)
 
 ---
 
+# 🕵️ Attenzione: si può essere criptici anche in Python...
+
+```python
+def f(x, y):
+    z = x * y * 0.22
+    return z
+
+i = f(150, 5)
+```
+
+**Lo zen di Python è una raccomandazione per chi sviluppa**
+
+Non è garantita dal linguaggio!
+
+---
+
 <!-- _class: lead -->
 
-# Domanda 4 — Dove si usa Python?
+# Dove si usa Python?
 
 <div class="question">È solo un linguaggio per imparare o ci si fanno cose serie?</div>
 
 ---
 
-<!-- _class: compact -->
-
-# Risposta — Python nella realtà
-
-Python è tra i linguaggi più usati al mondo. Viene usato anche in alcune parti di piattaforme come **YouTube, Spotify e Instagram**.
-
-Si usa per analizzare dati scientifici, automatizzare attività, controllare dispositivi, creare giochi e sviluppare strumenti di intelligenza artificiale.
-
-Con gli stessi mattoncini si può realizzare un piccolo gioco in pochi minuti oppure contribuire a un progetto reale.
-
-<div class="visual-strip">
-  <div class="visual-item"><span class="visual-icon">📊</span><strong>Dati</strong></div>
-  <div class="visual-item"><span class="visual-icon">⚙️</span><strong>Automazione</strong></div>
-  <div class="visual-item"><span class="visual-icon">🎮</span><strong>Giochi</strong></div>
-  <div class="visual-item"><span class="visual-icon">🤖</span><strong>AI</strong></div>
-</div>
-
----
-
-# 🐍 Python: perché è interessante?
+# 🐍 Le ragioni del successo di Python
 
 - 🔓 open source
 - 🧱 ad alto livello
@@ -369,7 +327,7 @@ Con gli stessi mattoncini si può realizzare un piccolo gioco in pochi minuti op
 
 <br>
 
-Prima libreria standard:
+Prima le librerie standard:
 
 - file e cartelle / date e orari
 - rete e email / matematica
@@ -409,13 +367,24 @@ file = Path("dati.csv")
 - **Finanza**: risk analysis e automazione
 - **Didattica**: prototipi rapidi
 
-Usato ovunque non significa “perfetto ovunque”.
+Usato ovunque non significa “da usare sempre”.
+
+---
+
+# 🎯 Quiz: trova l'intruso
+
+Quale affermazione è meno corretta?
+
+<div class="choice">A — Python privilegia leggibilità</div>
+<div class="choice">B — Python ha un ecosistema enorme</div>
+<div class="choice">C — Python è sempre il più veloce</div>
+<div class="choice">D — Python è adatto alla prototipazione</div>
 
 ---
 
 <!-- _class: lead -->
 
-# Domanda 5 — La conoscenza
+# La conoscenza
 
 <div class="question">Se aveste la ricetta segreta per la torta più buona del mondo, la terreste chiusa in cassaforte o la pubblichereste online?</div>
 
@@ -424,11 +393,11 @@ Usato ovunque non significa “perfetto ovunque”.
 
 <!-- _class: compact -->
 
-# Risposta — 🔓 L'Open Source
+# 🔓 L'Open Source
 
 Nel software esiste anche una filosofia diversa: l'**Open Source**. Il codice sorgente è reso disponibile con una licenza che permette di usarlo, studiarlo, modificarlo e ridistribuirlo secondo le sue condizioni.
 
-Python è cresciuto anche grazie a persone e organizzazioni che possono imparare dal codice, riutilizzarlo e proporre miglioramenti.
+Python è cresciuto anche e soprattutto grazie a persone e organizzazioni che possono imparare dal codice, riutilizzarlo e proporre miglioramenti.
 
 
 ---
@@ -448,7 +417,7 @@ Licenze diverse possono imporre obblighi o limitazioni.
 
 <!-- _class: lead -->
 
-# Domanda 6 — Chi ci guadagna?
+# Chi ci guadagna?
 
 <div class="question">Se è aperto e spesso gratuito, perché tante persone dedicano tempo a scrivere codice per gli altri?</div>
 
@@ -483,26 +452,6 @@ Anche aziende e professionisti possono trarne vantaggio: condividere strumenti f
 - **Godot**: videogiochi
 
 <blockquote>L'Open Source è una parte dell'infrastruttura digitale, non una nicchia.</blockquote>
-
----
-
-# 🎯 Quiz finale: trova l'intruso
-
-Quale affermazione è meno corretta?
-
-<div class="choice">A — Python privilegia leggibilità</div>
-<div class="choice">B — Python ha un ecosistema enorme</div>
-<div class="choice">C — Python è sempre il più veloce</div>
-<div class="choice">D — Python è adatto alla prototipazione</div>
-
----
-
-# 🚀 Ricapitolando
-
-- Open Source = codice disponibile con una licenza
-- Python privilegia leggibilità e rapidità di sviluppo
-- Libreria standard ed ecosistema esterno sono i suoi superpoteri
-- il codice si legge più spesso di quanto si scriva
 
 ---
 
